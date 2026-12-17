@@ -171,3 +171,76 @@ autofit:
 ---
 ---
 # Links
+##### Präsentation
+
+<div class="grid grid-cols-2 gap-2 text-sm">
+
+https://y0ngg4n.github.io/Lorav4CaseSmallPresentation
+
+<div class="my-qr">
+    <QRCode
+      :width="80"
+      :height="80"
+      data="https://y0ngg4n.github.io/Lorav4CaseSmallPresentation"
+      :dotsOptions="{ type: 'extra-rounded' }"
+      :cornersSquareOptions="{ type: 'extra-rounded' }"
+      :cornersDotOptions="{ type: 'dot' }"
+    />   
+</div>
+</div>
+
+##### Model
+
+<div class="grid grid-cols-2 gap-2 text-sm">
+
+[https://cad.onshape.com/documents/5422794b4157d54d84bfa2e1/
+w/801f4944b839e13a2da518cb/e/84dd118ec6269176d68a4ffc?renderMode=0&uiState=6b233e0945cb3ff6fda27f64](https://cad.onshape.com/documents/5422794b4157d54d84bfa2e1/w/801f4944b839e13a2da518cb/e/84dd118ec6269176d68a4ffc?renderMode=0&uiState=6b233e0945cb3ff6fda27f64)
+
+<div class="my-qr">
+    <QRCode
+      :width="80"
+      :height="80"
+      data="https://y0ngg4n.github.io/Lorav4CaseSmallPresentation"
+      :dotsOptions="{ type: 'extra-rounded' }"
+      :cornersSquareOptions="{ type: 'extra-rounded' }"
+      :cornersDotOptions="{ type: 'dot' }"
+    />   
+</div>
+</div>
+
+##### 3D-Druck Stammtisch
+
+<div class="grid grid-cols-2 gap-2 text-sm">
+
+https://openlab-augsburg.de/events/d73065f7-8177-4908-8d32-86f97562dbbf_2026-12-15
+
+<div class="my-qr">
+    <QRCode
+      :width="85"
+      :height="85"
+      data="https://openlab-augsburg.de/events/55bed426-443f-4e87-a6b7-28c3edd6da43_2026-12-17"
+      :dotsOptions="{ type: 'extra-rounded' }"
+      :cornersSquareOptions="{ type: 'extra-rounded' }"
+      :cornersDotOptions="{ type: 'dot' }"
+    />   
+</div>
+</div>
+
+##### Datenfunk Stammtisch
+
+
+<div class="grid grid-cols-2 gap-2 text-sm">
+
+https://openlab-augsburg.de/events/55bed426-443f-4e87-a6b7-28c3edd6da43_2026-12-17
+
+<div class="my-qr">
+    <QRCode
+      :width="85"
+      :height="85"
+      data="https://openlab-augsburg.de/events/55bed426-443f-4e87-a6b7-28c3edd6da43_2026-12-17"
+      :dotsOptions="{ type: 'extra-rounded' }"
+      :cornersSquareOptions="{ type: 'extra-rounded' }"
+      :cornersDotOptions="{ type: 'dot' }"
+    />   
+</div>
+</div>
