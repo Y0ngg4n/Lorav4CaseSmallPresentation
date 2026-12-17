@@ -93,14 +93,14 @@ image:
 1. Dokumentation von Heltec v4 lesen
 2. v4 und Smartphone in Onshape nachmodellieren inklusive grobem Kabelverlauf
 <div class="grid grid-cols-2 gap-4 m-4">
-    <img src="/images/3.png" class="w-full max-h-40 object-contain" />
+    <img src="/images/3.png" class="w-full max-h-30 object-contain" />
     <img src="/images/4.png" class="w-full max-h-40 object-contain" />
 </div>
 
 3. Case außenrum bauen
 <div class="grid grid-cols-2 gap-4 m-4">
-    <img src="/images/4.png" class="w-full max-h-40 object-contain" />
-    <img src="/images/5.png" class="w-full max-h-40 object-contain" />
+    <img src="/images/4.png" class="w-full max-h-30 object-contain" />
+    <img src="/images/5.png" class="w-full max-h-30 object-contain" />
 </div>
 
 ---
@@ -109,11 +109,11 @@ image:
 # Umsetzung
 4. Magsafe kompatibel machen
 
-  <img src="/images/8.png" class="max-h-35 object-contain" />
+  <img src="/images/8.png" class="max-h-30 object-contain" />
   
 5. Antenne befestigen
 
-  <img src="/images/2.png" class="max-h-35 object-contain" />
+  <img src="/images/2.png" class="max-h-30 object-contain" />
   
 5. drucken
 6. Fehler beheben und verbessern
@@ -125,10 +125,10 @@ image:
 # Probleme
 ## Soooo viele...
 - 3 Ebenen → Modular
-<img src="/images/1.png" class="w-full max-h-40 object-contain" />
+<img src="/images/1.png" class="w-full max-h-30 object-contain" />
 
 - Kabelmanagment?
-<img src="/images/2.png" class="w-full max-h-40 object-contain" />
+<img src="/images/2.png" class="w-full max-h-30 object-contain" />
 
 ---
 ---
@@ -136,14 +136,14 @@ image:
 ## Soooo viele...
 - Wie Antenne befestigen?
 <div class="grid grid-cols-3 gap-4 m-4">
-    <img src="/images/2.png" class="w-full max-h-40 object-contain" />
-    <img src="/images/11.png" class="w-full max-h-40 object-contain" />
-    <img src="/images/12.png" class="w-full max-h-40 object-contain" />
+    <img src="/images/2.png" class="w-full max-h-30 object-contain" />
+    <img src="/images/11.png" class="w-full max-h-30 object-contain" />
+    <img src="/images/12.png" class="w-full max-h-30 object-contain" />
 </div>
 - Wie Haken befestigen?
 <div class="grid grid-cols-2 gap-4 m-4">
-    <img src="/images/9.png" class="w-full max-h-40 object-contain" />
-    <img src="/images/10.png" class="w-full max-h-40 object-contain" />
+    <img src="/images/9.png" class="w-full max-h-30 object-contain" />
+    <img src="/images/10.png" class="w-full max-h-30 object-contain" />
 </div>
 
 ---
@@ -157,30 +157,48 @@ image:
 </div>
 
 ---
-layout: auto-default
-autofit:
-  alignment: top
-  smallTiers: 2
+layout: default
 ---
 
-# Demo
-<div class="h-100 w-full mt-4">
+<div class="absolute inset-0">
   <ThreeViewer src="/models/Demo.glb" />
 </div>
 
+<h1 class="relative z-10 pointer-events-none">Demo</h1>
+---
+---
+# TODO
+- [ ]  Besseres Kabelmanagment
+- [ ]  Magsafe für Hände optimieren und so klein wie möglich halten
+
+### Erweiterungen
+
+- [ ]  Wireless Tracker v2
+    
+<div class="grid grid-cols-2 gap-4 m-4">
+    <img src="/images/trackerv2.png" class="w-full max-h-25 object-contain" />
+</div>
+
+- [ ]  RadioCore Framework Slot 
+
+<div class="grid grid-cols-2 gap-4 m-4">
+    <img src="/images/radiocore.png" class="w-full max-h-25 object-contain" />
+    <img src="/images/framework.avif" class="w-full max-h-25 object-contain" />
+</div>
 ---
 ---
 # Links
-##### Präsentation
 
-<div class="grid grid-cols-2 gap-2 text-sm">
+<div class="grid grid-cols-3 gap-2 text-sm">
 
-https://y0ngg4n.github.io/Lorav4CaseSmallPresentation
+##### Präsentation 
 
-<div class="my-qr">
+[Link](https://y0ngg4n.github.io/Lorav4CaseSmallPresentation)
+
+<div class="my-qr p-4">
     <QRCode
-      :width="80"
-      :height="80"
+      :width="75"
+      :height="75"
       data="https://y0ngg4n.github.io/Lorav4CaseSmallPresentation"
       :dotsOptions="{ type: 'extra-rounded' }"
       :cornersSquareOptions="{ type: 'extra-rounded' }"
@@ -189,17 +207,17 @@ https://y0ngg4n.github.io/Lorav4CaseSmallPresentation
 </div>
 </div>
 
-##### Model
+<div class="grid grid-cols-3 gap-2 text-sm">
 
-<div class="grid grid-cols-2 gap-2 text-sm">
+##### Model 
 
-[https://cad.onshape.com/documents/5422794b4157d54d84bfa2e1/
-w/801f4944b839e13a2da518cb/e/84dd118ec6269176d68a4ffc?renderMode=0&uiState=6b233e0945cb3ff6fda27f64](https://cad.onshape.com/documents/5422794b4157d54d84bfa2e1/w/801f4944b839e13a2da518cb/e/84dd118ec6269176d68a4ffc?renderMode=0&uiState=6b233e0945cb3ff6fda27f64)
+[Link](https://cad.onshape.com/documents/5422794b4157d54d84bfa2e1/w/801f4944b839e13a2da518cb/e/84dd118ec6269176d68a4ffc?renderMode=0&uiState=6b233e0945cb3ff6fda27f64)
 
-<div class="my-qr">
+
+<div class="my-qr p-4">
     <QRCode
-      :width="80"
-      :height="80"
+      :width="75"
+      :height="75"
       data="https://y0ngg4n.github.io/Lorav4CaseSmallPresentation"
       :dotsOptions="{ type: 'extra-rounded' }"
       :cornersSquareOptions="{ type: 'extra-rounded' }"
@@ -207,38 +225,38 @@ w/801f4944b839e13a2da518cb/e/84dd118ec6269176d68a4ffc?renderMode=0&uiState=6b233
     />   
 </div>
 </div>
+
+<div class="grid grid-cols-3 gap-2 text-sm">
 
 ##### 3D-Druck Stammtisch
 
-<div class="grid grid-cols-2 gap-2 text-sm">
+[Link](https://openlab-augsburg.de/events/55bed426-443f-4e87-a6b7-28c3edd6da43_2026-12-17)
 
-https://openlab-augsburg.de/events/d73065f7-8177-4908-8d32-86f97562dbbf_2026-12-15
-
-<div class="my-qr">
+<div class="my-qr p-4">
     <QRCode
-      :width="85"
-      :height="85"
-      data="https://openlab-augsburg.de/events/55bed426-443f-4e87-a6b7-28c3edd6da43_2026-12-17"
-      :dotsOptions="{ type: 'extra-rounded' }"
+      :width="75"
+      :height="75"
+      data="https://www.openlab-augsburg.de/events/d73065f7-8177-4908-8d32-86f97562dbbf_2026-12-22"
+      :dotsOptions="{ type: 'extra-rounded', roundSize: false }"
       :cornersSquareOptions="{ type: 'extra-rounded' }"
       :cornersDotOptions="{ type: 'dot' }"
     />   
 </div>
 </div>
 
-##### Datenfunk Stammtisch
 
+<div class="grid grid-cols-3 gap-2 text-sm">
 
-<div class="grid grid-cols-2 gap-2 text-sm">
+##### Datenfunk Stammtisch, heute 19 Uhr, Bäckergasse 32
 
-https://openlab-augsburg.de/events/55bed426-443f-4e87-a6b7-28c3edd6da43_2026-12-17
+[Link](https://www.openlab-augsburg.de/events/55bed426-443f-4e87-a6b7-28c3edd6da43_2026-12-17)
 
-<div class="my-qr">
+<div class="my-qr p-4">
     <QRCode
-      :width="85"
-      :height="85"
+      :width="75"
+      :height="75"
       data="https://openlab-augsburg.de/events/55bed426-443f-4e87-a6b7-28c3edd6da43_2026-12-17"
-      :dotsOptions="{ type: 'extra-rounded' }"
+      :dotsOptions="{ type: 'extra-rounded', roundSize: false }"
       :cornersSquareOptions="{ type: 'extra-rounded' }"
       :cornersDotOptions="{ type: 'dot' }"
     />   
