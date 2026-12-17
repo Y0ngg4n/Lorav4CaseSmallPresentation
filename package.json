@@ -1,0 +1,22 @@
+{
+  "name": "lorav4casesmall",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^53.4.0",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest",
+    "slidev-theme-tokyo-night-storm": "^0.1.0",
+    "three": "^0.187.0",
+    "vue": "^3.5.33"
+  },
+  "devDependencies": {
+    "slidev-addon-autofit": "github:evansumarosenberg/slidev-addon-autofit",
+    "slidev-addon-qrcode": "^1.0.2"
+  }
+}
