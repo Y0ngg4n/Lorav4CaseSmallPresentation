@@ -82,7 +82,7 @@ transition: slide-up
 - Schnell entfernbar
 - Magsafe kompatibel
 - Umklappbare große Antenne für besseren Empfang
-- Stabil
+- Einigermaßen stabil
 
 ---
 image:
@@ -94,7 +94,7 @@ image:
 2. v4 und Smartphone in Onshape nachmodellieren inklusive grobem Kabelverlauf
 <div class="grid grid-cols-2 gap-4 m-4">
     <img src="/images/3.png" class="w-full max-h-30 object-contain" />
-    <img src="/images/4.png" class="w-full max-h-40 object-contain" />
+    <img src="/images/4.png" class="w-full max-h-30 object-contain" />
 </div>
 
 3. Case außenrum bauen
